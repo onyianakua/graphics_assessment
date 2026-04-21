@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="YouTubeOpenGL.vcxproj" Id="798e22a1-c405-4449-91d8-7e5f66a360f2" />
+</Solution>
